@@ -1,0 +1,931 @@
+{
+  "common": {
+    "method": "WebcastChatMessage",
+    "msgId": "7675360033639582482",
+    "roomId": "7675341601376586517",
+    "createTime": "1787059023163",
+    "monitor": 0,
+    "isShowMsg": true,
+    "describe": "",
+    "foldType": "2",
+    "anchorFoldType": "2",
+    "priorityScore": "0",
+    "logId": "2026081821170248F72F6DF68F664EBF3A",
+    "msgProcessFilterK": "",
+    "msgProcessFilterV": "",
+    "fromIdc": "my",
+    "toIdc": "",
+    "filterMsgTags": [],
+    "anchorPriorityScore": "0",
+    "roomMessageHeatLevel": "4",
+    "foldTypeForWeb": "2",
+    "anchorFoldTypeForWeb": "2",
+    "clientSendTime": "1787059022396",
+    "dispatchStrategy": 0
+  },
+  "user": {
+    "id": "6873402035112477698",
+    "deprecated1": "0",
+    "nickname": "iya",
+    "deprecated2": 0,
+    "bioDescription": "",
+    "deprecated3": 0,
+    "deprecated4": "0",
+    "deprecated5": "",
+    "avatarThumb": {
+      "urlList": [
+        "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/394149969469cbdd916608e356db3216~tplv-tiktok-shrink:72:72.webp?dr=14561&refresh_token=d9f524c1&x-expires=1787230800&x-signature=wO7VsjHb8ojATSubBzA142Qago4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=my",
+        "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/394149969469cbdd916608e356db3216~tplv-tiktok-shrink:72:72.webp?dr=14561&refresh_token=74cf4057&x-expires=1787230800&x-signature=8%2FOIQ34S6oKIyAI47qokBZDTVP8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=my",
+        "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/394149969469cbdd916608e356db3216~tplv-tiktok-shrink:72:72.jpeg?dr=14561&refresh_token=41a02d9c&x-expires=1787230800&x-signature=1MFKjwlotASLS1b9N8uO5igDrWg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=my",
+        "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/394149969469cbdd916608e356db3216~tplv-tiktok-shrink:72:72.webp?dr=18049&refresh_token=33165fe7&x-expires=1787230800&x-signature=k8Ou4EIvJtaEvY7%2FfmnKRpgjjrI%3D&t=4d5b0474&ps=ae600521&shp=a5d48078&shcp=fdd36af4&idc=my",
+        "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/394149969469cbdd916608e356db3216~tplv-tiktok-shrink:72:72.webp?dr=18049&refresh_token=125c8c42&x-expires=1787230800&x-signature=P3TGQwttLXwDBaRBNv93N5G855Y%3D&t=4d5b0474&ps=ae600521&shp=a5d48078&shcp=fdd36af4&idc=my",
+        "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/394149969469cbdd916608e356db3216~tplv-tiktok-shrink:72:72.jpeg?dr=18049&refresh_token=d6399483&x-expires=1787230800&x-signature=k4xMC4hGuT2gbRL2XzBAdqT6dCI%3D&t=4d5b0474&ps=ae600521&shp=a5d48078&shcp=fdd36af4&idc=my"
+      ],
+      "uri": "100x100/tos-alisg-avt-0068/394149969469cbdd916608e356db3216",
+      "height": 0,
+      "width": 0,
+      "avgColor": "",
+      "imageType": 0,
+      "openWebUrl": "",
+      "isAnimated": false
+    },
+    "verified": false,
+    "deprecated6": 0,
+    "deprecated7": "",
+    "status": 0,
+    "createTime": "0",
+    "modifyTime": "0",
+    "secret": 0,
+    "shareQrcodeUri": "",
+    "deprecated8": 0,
+    "badgeImageList": [
+      {
+        "urlList": [
+          "https://p16-webcast.tiktokcdn.com/webcast-sg/webcast_admin_badge_tiktok.png~tplv-obj.image",
+          "https://p19-webcast.tiktokcdn.com/webcast-sg/webcast_admin_badge_tiktok.png~tplv-obj.image"
+        ],
+        "uri": "webcast-sg/webcast_admin_badge_tiktok.png",
+        "height": 16,
+        "width": 16,
+        "avgColor": "",
+        "imageType": 3,
+        "openWebUrl": "",
+        "isAnimated": false
+      }
+    ],
+    "followInfo": {
+      "followingCount": "2413",
+      "followerCount": "162",
+      "followStatus": "1",
+      "pushStatus": "0"
+    },
+    "payGrade": {
+      "deprecated20": "0",
+      "name": "",
+      "nextName": "",
+      "level": 0,
+      "deprecated23": "0",
+      "deprecated24": "0",
+      "deprecated25": "0",
+      "gradeDescribe": "",
+      "gradeIconList": [],
+      "screenChatType": "0",
+      "upgradeNeedConsume": "0",
+      "nextPrivileges": "",
+      "score": "0",
+      "gradeBanner": ""
+    },
+    "specialId": "",
+    "realTimeIcons": [],
+    "newRealTimeIcons": [],
+    "topVipNo": 0,
+    "userAttr": {
+      "isMuted": false,
+      "isAdmin": true,
+      "isSuperAdmin": false,
+      "muteDuration": "0",
+      "adminPermissions": {},
+      "hasVotingFunction": false,
+      "isChannelAdmin": false
+    },
+    "payScore": "0",
+    "ticketCount": "0",
+    "linkMicStats": 0,
+    "displayId": "martinaelinaa",
+    "withCommercePermission": false,
+    "withFusionShopEntry": false,
+    "deprecated21": "0",
+    "verifiedContent": "",
+    "topFans": [],
+    "secUid": "MS4wLjABAAAAbEhJcEnHs0Bt8g8XmWwtE5oSTH1aqw11_EizaoseQeOn-ja_cQEWpAaJ9BXeXydZ",
+    "userRole": 0,
+    "deprecated9": {
+      "type": "Buffer",
+      "data": []
+    },
+    "deprecated10": {
+      "type": "Buffer",
+      "data": []
+    },
+    "deprecated11": {
+      "type": "Buffer",
+      "data": []
+    },
+    "deprecated12": 0,
+    "deprecated13": 0,
+    "deprecated14": {
+      "type": "Buffer",
+      "data": []
+    },
+    "mediaBadgeImageList": [],
+    "deprecated15": 0,
+    "userVipInfo": {
+      "type": "Buffer",
+      "data": []
+    },
+    "commerceWebcastConfigIds": [],
+    "borderList": [],
+    "badgeList": [
+      {
+        "displayType": 2,
+        "priorityType": 10,
+        "sceneType": 1,
+        "position": 2,
+        "displayStatus": 0,
+        "greyedByClient": "0",
+        "exhibitionType": 0,
+        "openweburl": "",
+        "display": false,
+        "privilegeLogExtra": {
+          "dataVersion": "0",
+          "privilegeId": "0",
+          "privilegeVersion": "0",
+          "privilegeOrderId": "",
+          "level": "0",
+          "startTime": "0",
+          "endTime": "0"
+        },
+        "text": {
+          "displayType": 2,
+          "key": "pm_mt_moderator_im",
+          "defaultPattern": "Moderator",
+          "pieces": []
+        },
+        "isCustomized": false
+      },
+      {
+        "displayType": 4,
+        "priorityType": 20,
+        "sceneType": 8,
+        "position": 1,
+        "displayStatus": 0,
+        "greyedByClient": "0",
+        "exhibitionType": 0,
+        "openweburl": "aweme://roma_redirect/?spark_page=user_level_main_page_privilege_panel",
+        "display": true,
+        "privilegeLogExtra": {
+          "dataVersion": "2",
+          "privilegeId": "7138381747292509988",
+          "privilegeVersion": "0",
+          "privilegeOrderId": "mock_fix_width_transparent_7138381747292509988",
+          "level": "13",
+          "startTime": "0",
+          "endTime": "0"
+        },
+        "combine": {
+          "displayType": 4,
+          "icon": {
+            "urlList": [
+              "https://p16-webcast.tiktokcdn.com/webcast-va/grade_badge_icon_lite_lv10_v1.png~tplv-obj.image",
+              "https://p19-webcast.tiktokcdn.com/webcast-va/grade_badge_icon_lite_lv10_v1.png~tplv-obj.image"
+            ],
+            "uri": "webcast-va/grade_badge_icon_lite_lv10_v1.png",
+            "height": 0,
+            "width": 0,
+            "avgColor": "",
+            "imageType": 0,
+            "openWebUrl": "aweme://roma_redirect/?spark_page=user_level_main_page_privilege_panel",
+            "isAnimated": false
+          },
+          "str": "13",
+          "padding": {
+            "useSpecific": true,
+            "middlePadding": 1,
+            "badgeWidth": 32,
+            "leftPadding": 0,
+            "rightPadding": 0,
+            "iconTopPadding": 0,
+            "iconBottomPadding": 0,
+            "horizontalPaddingRule": 0,
+            "verticalPaddingRule": 0
+          },
+          "fontStyle": {
+            "fontSize": 0,
+            "fontWidth": 0,
+            "fontColor": "",
+            "borderColor": ""
+          },
+          "profileCardPanel": {
+            "useNewProfileCardStyle": false,
+            "badgeTextPosition": 0,
+            "projectionConfig": {
+              "useProjection": false,
+              "icon": {
+                "urlList": [],
+                "uri": "",
+                "height": 0,
+                "width": 0,
+                "avgColor": "",
+                "imageType": 0,
+                "openWebUrl": "",
+                "isAnimated": false
+              }
+            },
+            "profileContent": {
+              "useContent": false,
+              "iconList": []
+            }
+          },
+          "background": {
+            "image": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            },
+            "backgroundColorCode": "#993F7DF6",
+            "borderColorCode": "",
+            "leftSideImage": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            }
+          },
+          "backgroundDarkMode": {
+            "image": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            },
+            "backgroundColorCode": "#993F7DF6",
+            "borderColorCode": "",
+            "leftSideImage": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            }
+          },
+          "iconAutoMirrored": false,
+          "backgroundAutoMirrored": false,
+          "publicScreenShowStyle": 14,
+          "personalCardShowStyle": 15,
+          "ranklistOnlineAudienceShowStyle": 0,
+          "multiGuestShowStyle": 0,
+          "paddingNewFont": {
+            "useSpecific": true,
+            "middlePadding": 1,
+            "badgeWidth": 32,
+            "leftPadding": 0,
+            "rightPadding": 0,
+            "iconTopPadding": 0,
+            "iconBottomPadding": 0,
+            "horizontalPaddingRule": 0,
+            "verticalPaddingRule": 0
+          }
+        },
+        "isCustomized": false
+      },
+      {
+        "displayType": 4,
+        "priorityType": 30,
+        "sceneType": 10,
+        "position": 1,
+        "displayStatus": 0,
+        "greyedByClient": "0",
+        "exhibitionType": 0,
+        "openweburl": "",
+        "display": true,
+        "privilegeLogExtra": {
+          "dataVersion": "2",
+          "privilegeId": "7196929090442529541",
+          "privilegeVersion": "0",
+          "privilegeOrderId": "mock_fix_width_transparent_7196929090442529541",
+          "level": "18",
+          "startTime": "0",
+          "endTime": "0"
+        },
+        "combine": {
+          "displayType": 4,
+          "icon": {
+            "urlList": [
+              "https://p16-webcast.tiktokcdn.com/webcast-va/webcast-va-fans_badge_icon_lv10_v2.png~tplv-obj.image",
+              "https://p19-webcast.tiktokcdn.com/webcast-va/webcast-va-fans_badge_icon_lv10_v2.png~tplv-obj.image"
+            ],
+            "uri": "webcast-va/webcast-va-fans_badge_icon_lv10_v2.png",
+            "height": 0,
+            "width": 0,
+            "avgColor": "",
+            "imageType": 0,
+            "openWebUrl": "",
+            "isAnimated": false
+          },
+          "str": "MEOW",
+          "padding": {
+            "useSpecific": true,
+            "middlePadding": 1,
+            "badgeWidth": 0,
+            "leftPadding": 2,
+            "rightPadding": 3,
+            "iconTopPadding": 0,
+            "iconBottomPadding": 0,
+            "horizontalPaddingRule": 1,
+            "verticalPaddingRule": 0
+          },
+          "fontStyle": {
+            "fontSize": 0,
+            "fontWidth": 0,
+            "fontColor": "",
+            "borderColor": ""
+          },
+          "profileCardPanel": {
+            "useNewProfileCardStyle": false,
+            "badgeTextPosition": 0,
+            "projectionConfig": {
+              "useProjection": false,
+              "icon": {
+                "urlList": [],
+                "uri": "",
+                "height": 0,
+                "width": 0,
+                "avgColor": "",
+                "imageType": 0,
+                "openWebUrl": "",
+                "isAnimated": false
+              }
+            },
+            "profileContent": {
+              "useContent": false,
+              "iconList": []
+            }
+          },
+          "background": {
+            "image": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            },
+            "backgroundColorCode": "#80FF5E3A",
+            "borderColorCode": "",
+            "leftSideImage": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            }
+          },
+          "backgroundDarkMode": {
+            "image": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            },
+            "backgroundColorCode": "#80FF5E3A",
+            "borderColorCode": "",
+            "leftSideImage": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            }
+          },
+          "iconAutoMirrored": false,
+          "backgroundAutoMirrored": false,
+          "publicScreenShowStyle": 14,
+          "personalCardShowStyle": 15,
+          "ranklistOnlineAudienceShowStyle": 0,
+          "multiGuestShowStyle": 0,
+          "paddingNewFont": {
+            "useSpecific": true,
+            "middlePadding": 1,
+            "badgeWidth": 0,
+            "leftPadding": 2,
+            "rightPadding": 3,
+            "iconTopPadding": 0,
+            "iconBottomPadding": 0,
+            "horizontalPaddingRule": 1,
+            "verticalPaddingRule": 0
+          }
+        },
+        "isCustomized": false
+      },
+      {
+        "displayType": 4,
+        "priorityType": 10,
+        "sceneType": 1,
+        "position": 2,
+        "displayStatus": 0,
+        "greyedByClient": "0",
+        "exhibitionType": 0,
+        "openweburl": "",
+        "display": true,
+        "privilegeLogExtra": {
+          "dataVersion": "0",
+          "privilegeId": "0",
+          "privilegeVersion": "0",
+          "privilegeOrderId": "",
+          "level": "0",
+          "startTime": "0",
+          "endTime": "0"
+        },
+        "combine": {
+          "displayType": 4,
+          "icon": {
+            "urlList": [
+              "https://p16-webcast.tiktokcdn.com/webcast-va/moderater_badge_icon.png~tplv-obj.image",
+              "https://p19-webcast.tiktokcdn.com/webcast-va/moderater_badge_icon.png~tplv-obj.image"
+            ],
+            "uri": "webcast-va/moderater_badge_icon.png",
+            "height": 14,
+            "width": 14,
+            "avgColor": "",
+            "imageType": 3,
+            "openWebUrl": "",
+            "isAnimated": false
+          },
+          "text": {
+            "key": "pm_mt_moderator_im",
+            "defaultPattern": "Moderator",
+            "pieces": []
+          },
+          "str": "",
+          "background": {
+            "image": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            },
+            "backgroundColorCode": "#803F3F3F",
+            "borderColorCode": "",
+            "leftSideImage": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            }
+          },
+          "backgroundDarkMode": {
+            "image": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            },
+            "backgroundColorCode": "#803F3F3F",
+            "borderColorCode": "",
+            "leftSideImage": {
+              "urlList": [],
+              "uri": "",
+              "height": 0,
+              "width": 0,
+              "avgColor": "",
+              "imageType": 0,
+              "openWebUrl": "",
+              "isAnimated": false
+            }
+          },
+          "iconAutoMirrored": false,
+          "backgroundAutoMirrored": false,
+          "publicScreenShowStyle": 12,
+          "personalCardShowStyle": 14,
+          "ranklistOnlineAudienceShowStyle": 0,
+          "multiGuestShowStyle": 0
+        },
+        "isCustomized": false
+      }
+    ],
+    "mintTypeLabel": [],
+    "deprecated19": false,
+    "allowFindByContacts": false,
+    "allowOthersDownloadVideo": false,
+    "allowOthersDownloadWhenSharingVideo": false,
+    "allowShareShowProfile": false,
+    "allowShowInGossip": false,
+    "allowShowMyAction": false,
+    "allowStrangeComment": false,
+    "allowUnfollowerComment": false,
+    "allowUseLinkmic": false,
+    "bgImgUrl": "",
+    "deprecated18": "",
+    "deprecated16": false,
+    "blockStatus": 0,
+    "commentRestrict": 0,
+    "constellation": "",
+    "disableIchat": 0,
+    "enableIchatImg": "0",
+    "exp": 0,
+    "fanTicketCount": "0",
+    "foldStrangerChat": false,
+    "followStatus": "0",
+    "deprecated28": false,
+    "deprecated29": "",
+    "ichatRestrictType": 0,
+    "idStr": "",
+    "isFollower": false,
+    "isFollowing": false,
+    "needProfileGuide": false,
+    "payScores": "0",
+    "pushCommentStatus": false,
+    "pushDigg": false,
+    "pushFollow": false,
+    "pushFriendAction": false,
+    "pushIchat": false,
+    "pushStatus": false,
+    "pushVideoPost": false,
+    "pushVideoRecommend": false,
+    "stats": {
+      "type": "Buffer",
+      "data": []
+    },
+    "deprecated17": false,
+    "verifiedReason": "",
+    "withCarManagementPermission": false,
+    "upcomingEventList": [],
+    "scmLabel": "",
+    "isBlock": false,
+    "isSubscribe": false,
+    "isAnchorMarked": false,
+    "enigmaInfo": {
+      "isEnigmaMaskOn": false
+    }
+  },
+  "content": " ",
+  "visibleToSender": false,
+  "fullScreenTextColor": "",
+  "inputType": 0,
+  "emotes": [
+    {
+      "index": 0,
+      "emote": {
+        "emoteId": "7594531670394702612",
+        "image": {
+          "urlList": [
+            "https://p16-webcast.tiktokcdn.com/webcast-sg/sub_264793d6824e87e720fda017b1f3e80315bea1f57a1bff5302cae9b00670ca83_1768239721742772~tplv-fyjuxuxag8-webp.webp",
+            "https://p19-webcast.tiktokcdn.com/webcast-sg/sub_264793d6824e87e720fda017b1f3e80315bea1f57a1bff5302cae9b00670ca83_1768239721742772~tplv-fyjuxuxag8-webp.webp"
+          ],
+          "uri": "webcast-sg/sub_264793d6824e87e720fda017b1f3e80315bea1f57a1bff5302cae9b00670ca83_1768239721742772",
+          "height": 0,
+          "width": 0,
+          "avgColor": "#A3897C",
+          "imageType": 0,
+          "openWebUrl": "",
+          "isAnimated": false
+        },
+        "auditStatus": 0,
+        "uuid": "",
+        "emoteType": 0,
+        "contentSource": 0,
+        "emotePrivateType": 0,
+        "packageId": "fansclub",
+        "rewardCondition": 0,
+        "createTime": "0",
+        "emoteScene": 2
+      }
+    }
+  ],
+  "contentLanguage": "un",
+  "quickChatScene": 0,
+  "communityFlaggedStatus": 0,
+  "userIdentity": {
+    "isGiftGiverOfAnchor": false,
+    "isSubscriberOfAnchor": false,
+    "isMutualFollowingWithAnchor": false,
+    "isFollowerOfAnchor": true,
+    "isModeratorOfAnchor": true,
+    "isAnchor": false
+  },
+  "commentQualityScores": [
+    {
+      "version": "user_type_rule",
+      "score": "400000"
+    },
+    {
+      "version": "community-flagged",
+      "score": "1622615"
+    },
+    {
+      "version": "commentator_id",
+      "score": "6873402035112477698"
+    },
+    {
+      "version": "default",
+      "score": "1787059023529000"
+    },
+    {
+      "version": "default_app",
+      "score": "10000"
+    },
+    {
+      "version": "rankV3",
+      "score": "1787059030000099"
+    },
+    {
+      "version": "ttp_rule_rerank",
+      "score": "1787059033034000"
+    },
+    {
+      "version": "timestamp_desc",
+      "score": "98212940976966000"
+    },
+    {
+      "version": "tikcast_community_comment_18866_v7_r655069",
+      "score": "1787059030016842"
+    },
+    {
+      "version": "tikcast_community_comment_18866_v7_r655069_desc",
+      "score": "1787059039983156"
+    },
+    {
+      "version": "idc_rule_rerank",
+      "score": "1787059023033000"
+    },
+    {
+      "version": "v13_r712088",
+      "score": "1787059020584859"
+    },
+    {
+      "version": "batch_rank_v1",
+      "score": "1787059050584859"
+    },
+    {
+      "version": "v20_r1002545",
+      "score": "1787059020382862"
+    }
+  ],
+  "commentTag": [
+    0
+  ],
+  "publicAreaMessageCommon": {
+    "scrollGapCount": "0",
+    "anchorScrollGapCount": "0",
+    "releaseToScrollArea": false,
+    "anchorReleaseToScrollArea": false,
+    "isAnchorMarked": false,
+    "creatorSuccessInfo": {
+      "tags": [],
+      "topic": {
+        "topicActionType": 1,
+        "topicText": {
+          "key": "ttlive_negScreenCompanion_actionTag_memberLevelTag",
+          "defaultPattern": "High level member",
+          "defaultFormat": {
+            "color": "#ffffffff",
+            "bold": false,
+            "italic": false,
+            "weight": 400,
+            "italicAngle": 0,
+            "fontSize": 0,
+            "useHeighLightColor": false,
+            "useRemoteClor": false
+          },
+          "pieces": []
+        },
+        "topicTips": {
+          "key": "ttlive_negScreenCompanion_actionTag_memberLevelTip",
+          "defaultPattern": "You can follow back and start interacting with them!",
+          "defaultFormat": {
+            "color": "#ffffffff",
+            "bold": false,
+            "italic": false,
+            "weight": 400,
+            "italicAngle": 0,
+            "fontSize": 0,
+            "useHeighLightColor": false,
+            "useRemoteClor": false
+          },
+          "pieces": []
+        },
+        "hasButton": true,
+        "actionButton": {
+          "buttonType": 1,
+          "buttonActiveText": {
+            "key": "ttlive_interactionTips_improveEngage_topic_actionBtn_follow",
+            "defaultPattern": "Follow",
+            "defaultFormat": {
+              "color": "#ffffffff",
+              "bold": false,
+              "italic": false,
+              "weight": 400,
+              "italicAngle": 0,
+              "fontSize": 0,
+              "useHeighLightColor": false,
+              "useRemoteClor": false
+            },
+            "pieces": []
+          },
+          "buttonInactiveText": {
+            "key": "ttlive_interactionTips_improveEngage_topic_actionBtn_following",
+            "defaultPattern": "Following",
+            "defaultFormat": {
+              "color": "#ffffffff",
+              "bold": false,
+              "italic": false,
+              "weight": 400,
+              "italicAngle": 0,
+              "fontSize": 0,
+              "useHeighLightColor": false,
+              "useRemoteClor": false
+            },
+            "pieces": []
+          },
+          "buttonSchema": "",
+          "enableButtonInactiveText": false
+        },
+        "tagType": 49,
+        "displayLocation": 0,
+        "eventTrackingFields": {},
+        "bizName": "",
+        "disableCountFrequencyControl": false
+      },
+      "topicList": [
+        {
+          "topicActionType": 1,
+          "topicText": {
+            "key": "ttlive_negScreenCompanion_actionTag_memberLevelTag",
+            "defaultPattern": "High level member",
+            "defaultFormat": {
+              "color": "#ffffffff",
+              "bold": false,
+              "italic": false,
+              "weight": 400,
+              "italicAngle": 0,
+              "fontSize": 0,
+              "useHeighLightColor": false,
+              "useRemoteClor": false
+            },
+            "pieces": []
+          },
+          "topicTips": {
+            "key": "ttlive_negScreenCompanion_actionTag_memberLevelTip",
+            "defaultPattern": "You can follow back and start interacting with them!",
+            "defaultFormat": {
+              "color": "#ffffffff",
+              "bold": false,
+              "italic": false,
+              "weight": 400,
+              "italicAngle": 0,
+              "fontSize": 0,
+              "useHeighLightColor": false,
+              "useRemoteClor": false
+            },
+            "pieces": []
+          },
+          "hasButton": true,
+          "actionButton": {
+            "buttonType": 1,
+            "buttonActiveText": {
+              "key": "ttlive_interactionTips_improveEngage_topic_actionBtn_follow",
+              "defaultPattern": "Follow",
+              "defaultFormat": {
+                "color": "#ffffffff",
+                "bold": false,
+                "italic": false,
+                "weight": 400,
+                "italicAngle": 0,
+                "fontSize": 0,
+                "useHeighLightColor": false,
+                "useRemoteClor": false
+              },
+              "pieces": []
+            },
+            "buttonInactiveText": {
+              "key": "ttlive_interactionTips_improveEngage_topic_actionBtn_following",
+              "defaultPattern": "Following",
+              "defaultFormat": {
+                "color": "#ffffffff",
+                "bold": false,
+                "italic": false,
+                "weight": 400,
+                "italicAngle": 0,
+                "fontSize": 0,
+                "useHeighLightColor": false,
+                "useRemoteClor": false
+              },
+              "pieces": []
+            },
+            "buttonSchema": "",
+            "enableButtonInactiveText": false
+          },
+          "tagType": 49,
+          "displayLocation": 0,
+          "eventTrackingFields": {},
+          "bizName": "",
+          "disableCountFrequencyControl": false
+        }
+      ]
+    },
+    "portraitInfo": {
+      "userMetrics": [
+        {
+          "type": 1,
+          "metricsValue": "13"
+        },
+        {
+          "type": 2,
+          "metricsValue": "0"
+        },
+        {
+          "type": 3,
+          "metricsValue": "1"
+        },
+        {
+          "type": 4,
+          "metricsValue": "18"
+        },
+        {
+          "type": 5,
+          "metricsValue": "6"
+        }
+      ],
+      "portraitTag": [
+        {
+          "tagId": "7399855526094195474",
+          "priority": "2",
+          "showValue": "ttlive_ls_msgGroups_viewerLabel_followedDays",
+          "showArgs": "{\"s_num\":\"18\",\"num\":\"18\"}"
+        },
+        {
+          "tagId": "7399855526094359314",
+          "priority": "5",
+          "showValue": "ttlive_ls_msgGroups_viewerLabel_memberDays",
+          "showArgs": "{\"s_num\":\"116\",\"num\":\"116\"}"
+        },
+        {
+          "tagId": "7399855526094244626",
+          "priority": "6",
+          "showValue": "ttlive_ls_msgGroups_viewerLabel_notSub",
+          "showArgs": ""
+        }
+      ]
+    },
+    "adminFoldType": "0",
+    "hideAboveScrollArea": false
+  },
+  "screenTime": "0",
+  "signature": "a886c6150c71b1e3f26c85e3a616382a",
+  "signatureVersion": "v1",
+  "ecStreamerKey": "",
+  "commentLabelScores": [],
+  "mentionUserList": [],
+  "mentionUsers": [],
+  "isOnCommentTray": false
+}

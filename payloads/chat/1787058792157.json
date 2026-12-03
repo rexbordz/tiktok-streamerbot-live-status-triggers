@@ -1,0 +1,320 @@
+{
+  "common": {
+    "method": "WebcastChatMessage",
+    "msgId": "7675359030983232274",
+    "roomId": "7675341601376586517",
+    "createTime": "1787058791523",
+    "monitor": 0,
+    "isShowMsg": true,
+    "describe": "",
+    "foldType": "2",
+    "anchorFoldType": "2",
+    "priorityScore": "0",
+    "logId": "202608182113106A21936FA01EC50FADC4",
+    "msgProcessFilterK": "",
+    "msgProcessFilterV": "",
+    "fromIdc": "my",
+    "toIdc": "",
+    "filterMsgTags": [],
+    "anchorPriorityScore": "0",
+    "roomMessageHeatLevel": "5",
+    "foldTypeForWeb": "2",
+    "anchorFoldTypeForWeb": "2",
+    "clientSendTime": "1787058790700",
+    "dispatchStrategy": 0
+  },
+  "user": {
+    "id": "7661561971242648583",
+    "deprecated1": "0",
+    "nickname": "Zyro°",
+    "deprecated2": 0,
+    "bioDescription": "",
+    "deprecated3": 0,
+    "deprecated4": "0",
+    "deprecated5": "",
+    "avatarThumb": {
+      "urlList": [
+        "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/e9aa76780a7b876d48b017ee04db5ed9~tplv-tiktok-shrink:72:72.webp?dr=14561&refresh_token=b04e8480&x-expires=1787230800&x-signature=qkXbV3zWN8c5jXFv89gX64lJTU4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=my",
+        "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/e9aa76780a7b876d48b017ee04db5ed9~tplv-tiktok-shrink:72:72.webp?dr=14561&refresh_token=6556f14f&x-expires=1787230800&x-signature=Kp6iLfSm2XwZ1sdL%2Fr8D%2FrKgPLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=my",
+        "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/e9aa76780a7b876d48b017ee04db5ed9~tplv-tiktok-shrink:72:72.jpeg?dr=14561&refresh_token=bb38be3d&x-expires=1787230800&x-signature=1nKz%2F%2BY%2FmBTiHUmjnHHftPnk8dE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=fdd36af4&idc=my",
+        "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/e9aa76780a7b876d48b017ee04db5ed9~tplv-tiktok-shrink:72:72.webp?dr=18049&refresh_token=3a064ba0&x-expires=1787230800&x-signature=3YdWSsKbVhl3lUrYLGs9WoAFPB8%3D&t=4d5b0474&ps=ae600521&shp=a5d48078&shcp=fdd36af4&idc=my",
+        "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/e9aa76780a7b876d48b017ee04db5ed9~tplv-tiktok-shrink:72:72.webp?dr=18049&refresh_token=1f5a5401&x-expires=1787230800&x-signature=aylc%2BGgDAcLrkXruAtH8M36XLY8%3D&t=4d5b0474&ps=ae600521&shp=a5d48078&shcp=fdd36af4&idc=my",
+        "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/e9aa76780a7b876d48b017ee04db5ed9~tplv-tiktok-shrink:72:72.jpeg?dr=18049&refresh_token=4b8d22c4&x-expires=1787230800&x-signature=v8sblsxHkH2Vrk9FaRe1WO5Z6V4%3D&t=4d5b0474&ps=ae600521&shp=a5d48078&shcp=fdd36af4&idc=my"
+      ],
+      "uri": "100x100/tos-alisg-avt-0068/e9aa76780a7b876d48b017ee04db5ed9",
+      "height": 0,
+      "width": 0,
+      "avgColor": "",
+      "imageType": 0,
+      "openWebUrl": "",
+      "isAnimated": false
+    },
+    "verified": false,
+    "deprecated6": 0,
+    "deprecated7": "",
+    "status": 0,
+    "createTime": "0",
+    "modifyTime": "0",
+    "secret": 0,
+    "shareQrcodeUri": "",
+    "deprecated8": 0,
+    "badgeImageList": [],
+    "followInfo": {
+      "followingCount": "64",
+      "followerCount": "21",
+      "followStatus": "0",
+      "pushStatus": "0"
+    },
+    "payGrade": {
+      "deprecated20": "0",
+      "name": "",
+      "nextName": "",
+      "level": 0,
+      "deprecated23": "0",
+      "deprecated24": "0",
+      "deprecated25": "0",
+      "gradeDescribe": "",
+      "gradeIconList": [],
+      "screenChatType": "0",
+      "upgradeNeedConsume": "0",
+      "nextPrivileges": "",
+      "score": "0",
+      "gradeBanner": ""
+    },
+    "specialId": "",
+    "realTimeIcons": [],
+    "newRealTimeIcons": [],
+    "topVipNo": 0,
+    "userAttr": {
+      "isMuted": false,
+      "isAdmin": false,
+      "isSuperAdmin": false,
+      "muteDuration": "0",
+      "adminPermissions": {},
+      "hasVotingFunction": false,
+      "isChannelAdmin": false
+    },
+    "payScore": "0",
+    "ticketCount": "0",
+    "linkMicStats": 0,
+    "displayId": "zyro10375",
+    "withCommercePermission": false,
+    "withFusionShopEntry": false,
+    "deprecated21": "0",
+    "verifiedContent": "",
+    "topFans": [],
+    "secUid": "MS4wLjABAAAAc4_ELNRvE4d65iL2C93h05zfqNQKdoTNdgQRnDkeIPEwKjf66owzHb7rimxB2I7B",
+    "userRole": 0,
+    "deprecated9": {
+      "type": "Buffer",
+      "data": []
+    },
+    "deprecated10": {
+      "type": "Buffer",
+      "data": []
+    },
+    "deprecated11": {
+      "type": "Buffer",
+      "data": []
+    },
+    "deprecated12": 0,
+    "deprecated13": 0,
+    "deprecated14": {
+      "type": "Buffer",
+      "data": []
+    },
+    "mediaBadgeImageList": [],
+    "deprecated15": 0,
+    "userVipInfo": {
+      "type": "Buffer",
+      "data": []
+    },
+    "commerceWebcastConfigIds": [],
+    "borderList": [],
+    "badgeList": [],
+    "mintTypeLabel": [],
+    "deprecated19": false,
+    "allowFindByContacts": false,
+    "allowOthersDownloadVideo": false,
+    "allowOthersDownloadWhenSharingVideo": false,
+    "allowShareShowProfile": false,
+    "allowShowInGossip": false,
+    "allowShowMyAction": false,
+    "allowStrangeComment": false,
+    "allowUnfollowerComment": false,
+    "allowUseLinkmic": false,
+    "bgImgUrl": "",
+    "deprecated18": "",
+    "deprecated16": false,
+    "blockStatus": 0,
+    "commentRestrict": 0,
+    "constellation": "",
+    "disableIchat": 0,
+    "enableIchatImg": "0",
+    "exp": 0,
+    "fanTicketCount": "0",
+    "foldStrangerChat": false,
+    "followStatus": "0",
+    "deprecated28": false,
+    "deprecated29": "",
+    "ichatRestrictType": 0,
+    "idStr": "",
+    "isFollower": false,
+    "isFollowing": false,
+    "needProfileGuide": false,
+    "payScores": "0",
+    "pushCommentStatus": false,
+    "pushDigg": false,
+    "pushFollow": false,
+    "pushFriendAction": false,
+    "pushIchat": false,
+    "pushStatus": false,
+    "pushVideoPost": false,
+    "pushVideoRecommend": false,
+    "stats": {
+      "type": "Buffer",
+      "data": []
+    },
+    "deprecated17": false,
+    "verifiedReason": "",
+    "withCarManagementPermission": false,
+    "upcomingEventList": [],
+    "scmLabel": "",
+    "isBlock": false,
+    "isSubscribe": false,
+    "isAnchorMarked": false,
+    "enigmaInfo": {
+      "isEnigmaMaskOn": false
+    }
+  },
+  "content": "ate try mo po mag br",
+  "visibleToSender": false,
+  "fullScreenTextColor": "",
+  "inputType": 0,
+  "emotes": [],
+  "contentLanguage": "tl",
+  "quickChatScene": 0,
+  "communityFlaggedStatus": 0,
+  "userIdentity": {
+    "isGiftGiverOfAnchor": false,
+    "isSubscriberOfAnchor": false,
+    "isMutualFollowingWithAnchor": false,
+    "isFollowerOfAnchor": false,
+    "isModeratorOfAnchor": false,
+    "isAnchor": false
+  },
+  "commentQualityScores": [
+    {
+      "version": "user_type_rule",
+      "score": "100000"
+    },
+    {
+      "version": "community-flagged",
+      "score": "9514023"
+    },
+    {
+      "version": "commentator_id",
+      "score": "7661561971242648583"
+    },
+    {
+      "version": "default",
+      "score": "1787058792023000"
+    },
+    {
+      "version": "default_app",
+      "score": "10000"
+    },
+    {
+      "version": "rankV3",
+      "score": "1787058800000099"
+    },
+    {
+      "version": "ttp_rule_rerank",
+      "score": "1787058801313000"
+    },
+    {
+      "version": "timestamp_desc",
+      "score": "98212941208687000"
+    },
+    {
+      "version": "tikcast_community_comment_18866_v7_r655069",
+      "score": "1787058800030527"
+    },
+    {
+      "version": "tikcast_community_comment_18866_v7_r655069_desc",
+      "score": "1787058809969472"
+    },
+    {
+      "version": "idc_rule_rerank",
+      "score": "1787058791313000"
+    },
+    {
+      "version": "v13_r712088",
+      "score": "1787058791313000"
+    },
+    {
+      "version": "batch_rank_v1",
+      "score": "1787058820013726"
+    },
+    {
+      "version": "v20_r1002545",
+      "score": "1787058790000000"
+    }
+  ],
+  "commentTag": [
+    0
+  ],
+  "publicAreaMessageCommon": {
+    "scrollGapCount": "0",
+    "anchorScrollGapCount": "0",
+    "releaseToScrollArea": false,
+    "anchorReleaseToScrollArea": false,
+    "isAnchorMarked": false,
+    "creatorSuccessInfo": {
+      "tags": [],
+      "topicList": []
+    },
+    "portraitInfo": {
+      "userMetrics": [
+        {
+          "type": 1,
+          "metricsValue": "1"
+        },
+        {
+          "type": 2,
+          "metricsValue": "0"
+        },
+        {
+          "type": 3,
+          "metricsValue": "0"
+        },
+        {
+          "type": 4,
+          "metricsValue": "0"
+        },
+        {
+          "type": 5,
+          "metricsValue": "246"
+        }
+      ],
+      "portraitTag": [
+        {
+          "tagId": "7399855526094244626",
+          "priority": "6",
+          "showValue": "ttlive_ls_msgGroups_viewerLabel_notSub",
+          "showArgs": ""
+        }
+      ]
+    },
+    "adminFoldType": "0",
+    "hideAboveScrollArea": false
+  },
+  "screenTime": "0",
+  "signature": "1ad73a0b1e95d9b6f16d6195a16a2f7c",
+  "signatureVersion": "v1",
+  "ecStreamerKey": "",
+  "commentLabelScores": [],
+  "mentionUserList": [],
+  "mentionUsers": [],
+  "isOnCommentTray": false
+}

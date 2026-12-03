@@ -1,0 +1,20 @@
+{
+  "name": "tiktok_sb_live_status_triggers",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@streamerbot/client": "^2.0.2",
+    "tiktok-live-connector": "^2.4.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

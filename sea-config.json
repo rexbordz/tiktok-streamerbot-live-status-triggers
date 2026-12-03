@@ -1,0 +1,5 @@
+{
+  "main": "dist/bundle.cjs",
+  "output": "tiktok-sb-live-status.exe",
+  "disableExperimentalSEAWarning": true
+}
